@@ -1,0 +1,21 @@
+your-school-app/
+├── .github/
+│   └── workflows/
+│       └── build-apk.yml        # GitHub Actions script to build APK
+├── lib/                         # (If using Flutter)
+│   ├── main.dart
+│   ├── theme/
+│   │   └── neon_theme.dart      # Dark navy & neon cyan/magenta/amber palette
+│   ├── models/                  # Student, Teacher, Fee, Notice, Result models
+│   ├── services/                # Firebase, WhatsApp API, Razorpay, PDF generator
+│   └── screens/
+│       ├── auth/                # Role-based Login (Admin, Teacher, Parent/Student)
+│       ├── admissions/          # Online Admission Form & Document Upload
+│       ├── attendance/          # Student & Teacher Attendance + Leave Reasons
+│       ├── notices/             # Notice Board & Broadcast Composer
+│       ├── fees/                # Fee Dues, Payment Gateway & PDF Receipts
+│       └── academics/           # Exam Results & Student Study Record Profile
+├── functions/                   # Backend Node.js Cloud Functions (WhatsApp triggers)
+├── assets/
+│   └── logo.png                 # Save your generated neon logo here
+└── pubspec.yaml
